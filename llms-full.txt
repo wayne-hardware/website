@@ -1,0 +1,883 @@
+# Wayne Hardware
+
+> Wayne Hardware (Wayne Hardware Solutions Ltd.) is a Canadian distributor of cabinet and furniture hardware based in Victoria, British Columbia. It supplies drawer slides, undermount slides, metal drawer boxes, cabinet hinges, brackets and fittings factory direct to cabinet makers, furniture manufacturers and hardware dealers across Canada, the United States and Europe. Its main customers are mid-range and premium businesses that want good value: dependable hardware, clear specifications and factory-direct prices. It also takes on ODM projects. Most orders ship factory direct from China and Thailand; Wayne Hardware also has warehouses in Canada and the United States.
+
+This file lists all 53 products and 192 SKUs. For a short overview, see [llms.txt](https://waynehardware.solutions/llms.txt).
+
+Specifications subject to change. Final dimensions, finish and packing are confirmed on your quotation.
+
+## Ball bearing slides
+
+### 17 mm Partial-Extension Ball Bearing Slide (WH-BB170)
+
+Compact two-section ball bearing slide that installs and removes quickly.
+
+- Page: https://waynehardware.solutions/products/wh-bb170/
+- Extension: Partial extension
+- Steel thickness: 0.8 × 0.8 mm (0.031 × 0.031 in)
+- Material: Cold-rolled steel
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BB170-300 | 300 mm (11.8 in) | 50 sets |
+| WH-BB170-350 | 350 mm (13.8 in) | 50 sets |
+| WH-BB170-400 | 400 mm (15.7 in) | 50 sets |
+| WH-BB170-450 | 450 mm (17.7 in) | 50 sets |
+| WH-BB170-500 | 500 mm (19.7 in) | 50 sets |
+
+### 35 mm Full-Extension Ball Bearing Slide (WH-BB350)
+
+Side-mount, three-section ball bearing slide, 35 mm profile.
+
+- Page: https://waynehardware.solutions/products/wh-bb350/
+- Extension: Full extension
+- Steel thickness: 0.9 × 0.9 × 0.9 mm (0.035 × 0.035 × 0.035 in)
+- Material: Cold-rolled steel
+- Finish: Zinc plated or electrophoretic (ED) coating
+- Side clearance: 12.5 mm (0.49 in)
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BB350-300 | 300 mm (11.8 in) | 20 sets |
+| WH-BB350-350 | 350 mm (13.8 in) | 20 sets |
+| WH-BB350-400 | 400 mm (15.7 in) | 20 sets |
+| WH-BB350-450 | 450 mm (17.7 in) | 20 sets |
+| WH-BB350-500 | 500 mm (19.7 in) | 20 sets |
+
+### 35 mm Full-Extension Ball Bearing Slide, Soft-Close (WH-BB351)
+
+Side-mount, three-section ball bearing slide, 35 mm profile with soft-close.
+
+- Page: https://waynehardware.solutions/products/wh-bb351/
+- Extension: Full extension
+- Function: Soft-close
+- Steel thickness: 0.9 × 0.9 × 0.9 mm (0.035 × 0.035 × 0.035 in)
+- Material: Cold-rolled steel
+- Finish: Zinc plated or electrophoretic (ED) coating
+- Side clearance: 12.5 mm (0.49 in)
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BB351-300 | 300 mm (11.8 in) | 20 sets |
+| WH-BB351-350 | 350 mm (13.8 in) | 20 sets |
+| WH-BB351-400 | 400 mm (15.7 in) | 20 sets |
+| WH-BB351-450 | 450 mm (17.7 in) | 20 sets |
+| WH-BB351-500 | 500 mm (19.7 in) | 20 sets |
+
+### 45 mm Full-Extension Ball Bearing Slide (WH-BB450)
+
+Side-mount, three-section ball bearing slide, 45 mm profile.
+
+- Page: https://waynehardware.solutions/products/wh-bb450/
+- Extension: Full extension
+- Steel thickness: 1.0 × 1.0 × 1.2 mm (0.039 × 0.039 × 0.047 in)
+- Material: Cold-rolled steel
+- Finish: Zinc plated or electrophoretic (ED) coating
+- Side clearance: 12.5 mm (0.49 in)
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BB450-300 | 300 mm (11.8 in) | 20 sets |
+| WH-BB450-350 | 350 mm (13.8 in) | 20 sets |
+| WH-BB450-400 | 400 mm (15.7 in) | 20 sets |
+| WH-BB450-450 | 450 mm (17.7 in) | 20 sets |
+| WH-BB450-500 | 500 mm (19.7 in) | 20 sets |
+
+### 45 mm Full-Extension Ball Bearing Slide, Soft-Close (WH-BB451)
+
+Side-mount, three-section ball bearing slide, 45 mm profile with soft-close.
+
+- Page: https://waynehardware.solutions/products/wh-bb451/
+- Extension: Full extension
+- Function: Soft-close
+- Steel thickness: 1.0 × 1.0 × 1.2 mm (0.039 × 0.039 × 0.047 in)
+- Material: Cold-rolled steel
+- Finish: Zinc plated or electrophoretic (ED) coating
+- Side clearance: 12.5 mm (0.49 in)
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BB451-300 | 300 mm (11.8 in) | 20 sets |
+| WH-BB451-350 | 350 mm (13.8 in) | 20 sets |
+| WH-BB451-400 | 400 mm (15.7 in) | 20 sets |
+| WH-BB451-450 | 450 mm (17.7 in) | 20 sets |
+| WH-BB451-500 | 500 mm (19.7 in) | 20 sets |
+
+### 45 mm Full-Extension Ball Bearing Slide, Push-to-Open (WH-BB452)
+
+Side-mount, three-section ball bearing slide, 45 mm profile with push-to-open (rebound) action.
+
+- Page: https://waynehardware.solutions/products/wh-bb452/
+- Extension: Full extension
+- Function: Push-to-open
+- Steel thickness: 1.0 × 1.0 × 1.2 mm (0.039 × 0.039 × 0.047 in)
+- Material: Cold-rolled steel
+- Finish: Zinc plated or electrophoretic (ED) coating
+- Side clearance: 12.5 mm (0.49 in)
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BB452-300 | 300 mm (11.8 in) | 20 sets |
+| WH-BB452-350 | 350 mm (13.8 in) | 20 sets |
+| WH-BB452-400 | 400 mm (15.7 in) | 20 sets |
+| WH-BB452-450 | 450 mm (17.7 in) | 20 sets |
+| WH-BB452-500 | 500 mm (19.7 in) | 20 sets |
+
+## Undermount slides
+
+### Full-Extension Undermount Slide, 16 mm Side, European Style with Clip (WH-CS161)
+
+Concealed undermount slide for drawer sides up to 16 mm, rated to 40 kg (88 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs161/
+- Extension: Full extension
+- Load rating: 40 kg (88 lb)
+- Lengths: 250–600 mm (9.8–23.6 in)
+- Max. drawer side thickness: 16 mm (0.63 in)
+- Finish: Galvanized
+- Height adjustment: 0–3 mm (0–0.12 in)
+- Width adjustment: ±1.5 mm (±0.06 in)
+- Depth adjustment: 0–3 mm (0–0.12 in)
+
+### Full-Extension Undermount Slide, 16 mm Side, American Style (WH-CS162)
+
+Concealed undermount slide for drawer sides up to 16 mm, rated to 40 kg (88 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs162/
+- Extension: Full extension
+- Load rating: 40 kg (88 lb)
+- Lengths: 229–533 mm (9.0–21.0 in)
+- Max. drawer side thickness: 16 mm (0.63 in)
+- Finish: Galvanized
+- Height adjustment: 0–3 mm (0–0.12 in)
+- Width adjustment: ±1.5 mm (±0.06 in)
+- Depth adjustment: 0–3 mm (0–0.12 in)
+
+### Partial-Extension Undermount Slide, Soft-Close (WH-CS163)
+
+Concealed undermount slide with self-close and soft-close action.
+
+- Page: https://waynehardware.solutions/products/wh-cs163/
+- Extension: Partial extension
+- Function: Self-close and soft-close
+- Max. drawer side thickness: 16 mm (0.63 in)
+- Steel thickness: 1.4 × 1.4 mm (0.055 × 0.055 in)
+- Material: Galvanized steel
+
+| SKU | Size |
+| --- | --- |
+| WH-CS163-300 | 300 mm (11.8 in) |
+
+### Full-Extension Undermount Slide, Soft-Close (WH-CS164)
+
+Concealed three-section undermount slide with self-close and soft-close action.
+
+- Page: https://waynehardware.solutions/products/wh-cs164/
+- Extension: Full extension
+- Function: Self-close and soft-close
+- Max. drawer side thickness: 16 mm (0.63 in)
+- Steel thickness: 1.8 × 1.4 × 1.0 mm (0.071 × 0.055 × 0.039 in)
+- Material: Galvanized steel
+
+| SKU | Size |
+| --- | --- |
+| WH-CS164-316 | 316 mm (12.4 in) |
+| WH-CS164-392 | 392 mm (15.4 in) |
+| WH-CS164-468 | 468 mm (18.4 in) |
+| WH-CS164-544 | 544 mm (21.4 in) |
+| WH-CS164-620 | 620 mm (24.4 in) |
+
+### Partial-Extension Undermount Slide, 16 mm Side, H42 Rail (WH-CS165)
+
+Concealed undermount slide for drawer sides up to 16 mm, rated to 25 kg (55 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs165/
+- Extension: Partial extension (2/3)
+- Load rating: 25 kg (55 lb)
+- Lengths: 250–600 mm (9.8–23.6 in)
+- Max. drawer side thickness: 16 mm (0.63 in)
+- Finish: Galvanized
+- Rail type: H42
+- Height adjustment: 0–4 mm (0–0.16 in)
+
+### Full-Extension Undermount Slide, 19 mm Side, European Style with Clip (WH-CS191)
+
+Concealed undermount slide for drawer sides up to 19 mm, rated to 40 kg (88 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs191/
+- Extension: Full extension
+- Load rating: 40 kg (88 lb)
+- Lengths: 250–600 mm (9.8–23.6 in)
+- Max. drawer side thickness: 19 mm (0.75 in)
+- Finish: Galvanized
+- Height adjustment: 0–3 mm (0–0.12 in)
+- Width adjustment: ±1.5 mm (±0.06 in)
+- Depth adjustment: 0–3 mm (0–0.12 in)
+
+### Full-Extension Undermount Slide, 19 mm Side, American Style (WH-CS192)
+
+Concealed undermount slide for drawer sides up to 19 mm, rated to 40 kg (88 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs192/
+- Extension: Full extension
+- Load rating: 40 kg (88 lb)
+- Lengths: 229–533 mm (9.0–21.0 in)
+- Max. drawer side thickness: 19 mm (0.75 in)
+- Finish: Galvanized
+- Height adjustment: 0–3 mm (0–0.12 in)
+- Width adjustment: ±1.5 mm (±0.06 in)
+- Depth adjustment: 0–3 mm (0–0.12 in)
+
+### Partial-Extension Undermount Slide, 19 mm Side, H42 Rail (WH-CS195)
+
+Concealed undermount slide for drawer sides up to 19 mm, rated to 25 kg (55 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs195/
+- Extension: Partial extension (2/3)
+- Load rating: 25 kg (55 lb)
+- Lengths: 250–600 mm (9.8–23.6 in)
+- Max. drawer side thickness: 19 mm (0.75 in)
+- Finish: Galvanized
+- Rail type: H42
+- Height adjustment: 0–4 mm (0–0.16 in)
+
+### Partial-Extension Undermount Slide, 19 mm Side, H24 Rail (WH-CS196)
+
+Concealed undermount slide for drawer sides up to 19 mm, rated to 25 kg (55 lb). Tool-free drawer installation and removal.
+
+- Page: https://waynehardware.solutions/products/wh-cs196/
+- Extension: Partial extension (2/3)
+- Load rating: 25 kg (55 lb)
+- Lengths: 250–600 mm (9.8–23.6 in)
+- Max. drawer side thickness: 19 mm (0.75 in)
+- Finish: Galvanized
+- Rail type: H24
+- Height adjustment: 0–4 mm (0–0.16 in)
+
+## Roller drawer slides
+
+### Straight Roller Drawer Slide (WH-RS101)
+
+Epoxy-coated steel roller slide for everyday cabinet drawers.
+
+- Page: https://waynehardware.solutions/products/wh-rs101/
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White, brown, black, grey; others on request
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-RS101-250 | 250 mm (9.8 in) | 25 sets |
+| WH-RS101-300 | 300 mm (11.8 in) | 25 sets |
+| WH-RS101-350 | 350 mm (13.8 in) | 25 sets |
+| WH-RS101-400 | 400 mm (15.7 in) | 25 sets |
+| WH-RS101-450 | 450 mm (17.7 in) | 25 sets |
+| WH-RS101-500 | 500 mm (19.7 in) | 25 sets |
+| WH-RS101-550 | 550 mm (21.7 in) | 25 sets |
+| WH-RS101-600 | 600 mm (23.6 in) | 25 sets |
+
+### Self-Closing Roller Drawer Slide (WH-RS102)
+
+Epoxy-coated steel roller slide with self-closing action.
+
+- Page: https://waynehardware.solutions/products/wh-rs102/
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White, brown, black, grey; others on request
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-RS102-250 | 250 mm (9.8 in) | 25 sets |
+| WH-RS102-300 | 300 mm (11.8 in) | 25 sets |
+| WH-RS102-350 | 350 mm (13.8 in) | 25 sets |
+| WH-RS102-400 | 400 mm (15.7 in) | 25 sets |
+| WH-RS102-450 | 450 mm (17.7 in) | 25 sets |
+| WH-RS102-500 | 500 mm (19.7 in) | 25 sets |
+| WH-RS102-550 | 550 mm (21.7 in) | 25 sets |
+| WH-RS102-600 | 600 mm (23.6 in) | 25 sets |
+
+### European-Style Roller Drawer Slide (WH-RS103)
+
+European-style epoxy-coated steel roller slide.
+
+- Page: https://waynehardware.solutions/products/wh-rs103/
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White, brown, black, grey; others on request
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-RS103-250 | 250 mm (9.8 in) | 25 sets |
+| WH-RS103-300 | 300 mm (11.8 in) | 25 sets |
+| WH-RS103-350 | 350 mm (13.8 in) | 25 sets |
+| WH-RS103-400 | 400 mm (15.7 in) | 25 sets |
+| WH-RS103-450 | 450 mm (17.7 in) | 25 sets |
+| WH-RS103-500 | 500 mm (19.7 in) | 25 sets |
+| WH-RS103-550 | 550 mm (21.7 in) | 25 sets |
+| WH-RS103-600 | 600 mm (23.6 in) | 25 sets |
+
+### Side-Mount Roller Drawer Slide (WH-RS104)
+
+Epoxy-coated steel roller slide that mounts to the side of the drawer.
+
+- Page: https://waynehardware.solutions/products/wh-rs104/
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White, brown, black, grey; others on request
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-RS104-250 | 250 mm (9.8 in) | 25 sets |
+| WH-RS104-300 | 300 mm (11.8 in) | 25 sets |
+| WH-RS104-350 | 350 mm (13.8 in) | 25 sets |
+| WH-RS104-400 | 400 mm (15.7 in) | 25 sets |
+| WH-RS104-450 | 450 mm (17.7 in) | 25 sets |
+| WH-RS104-500 | 500 mm (19.7 in) | 25 sets |
+| WH-RS104-550 | 550 mm (21.7 in) | 25 sets |
+| WH-RS104-600 | 600 mm (23.6 in) | 25 sets |
+
+### Clamp-On Roller Drawer Slide, Type A (WH-RS201)
+
+Epoxy-coated steel roller slide with clamp-on drawer rail.
+
+- Page: https://waynehardware.solutions/products/wh-rs201/
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White, brown, black, grey; others on request
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size |
+| --- | --- |
+| WH-RS201-250 | 250 mm (9.8 in) |
+| WH-RS201-300 | 300 mm (11.8 in) |
+| WH-RS201-350 | 350 mm (13.8 in) |
+| WH-RS201-400 | 400 mm (15.7 in) |
+| WH-RS201-450 | 450 mm (17.7 in) |
+| WH-RS201-500 | 500 mm (19.7 in) |
+| WH-RS201-550 | 550 mm (21.7 in) |
+| WH-RS201-600 | 600 mm (23.6 in) |
+
+### Clamp-On Roller Drawer Slide, Type B (WH-RS202)
+
+Epoxy-coated steel roller slide with clamp-on drawer rail.
+
+- Page: https://waynehardware.solutions/products/wh-rs202/
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White, brown, black, grey; others on request
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size |
+| --- | --- |
+| WH-RS202-250 | 250 mm (9.8 in) |
+| WH-RS202-300 | 300 mm (11.8 in) |
+| WH-RS202-350 | 350 mm (13.8 in) |
+| WH-RS202-400 | 400 mm (15.7 in) |
+| WH-RS202-450 | 450 mm (17.7 in) |
+| WH-RS202-500 | 500 mm (19.7 in) |
+| WH-RS202-550 | 550 mm (21.7 in) |
+| WH-RS202-600 | 600 mm (23.6 in) |
+
+### Kitchen Drawer Slide, White (WH-RS301)
+
+White epoxy-coated steel slide for kitchen cabinet drawers.
+
+- Page: https://waynehardware.solutions/products/wh-rs301/
+- Steel thickness: 1 mm (0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+
+| SKU | Size |
+| --- | --- |
+| WH-RS301-436 | 436 mm (17.2 in) |
+| WH-RS301-511 | 511 mm (20.1 in) |
+| WH-RS301-586 | 586 mm (23.1 in) |
+
+### Kitchen Drawer Slide, Galvanized (WH-RS302)
+
+Galvanized steel slide for kitchen cabinet drawers.
+
+- Page: https://waynehardware.solutions/products/wh-rs302/
+- Steel thickness: 0.8 mm (0.031 in)
+- Material: Galvanized steel
+
+### Kitchen Drawer Slide with Steel Rear Bracket (WH-RS303)
+
+White epoxy-coated steel slide supplied with a steel rear bracket.
+
+- Page: https://waynehardware.solutions/products/wh-rs303/
+- Steel thickness: 1 mm (0.039 in)
+- Material: Cold-rolled steel
+- Finish: Epoxy coating
+- Coating colours: White
+- Side clearance: 12.5 ± 0.5 mm (0.49 ± 0.02 in)
+
+| SKU | Size |
+| --- | --- |
+| WH-RS303-300 | 300 mm (11.8 in) |
+| WH-RS303-350 | 350 mm (13.8 in) |
+| WH-RS303-400 | 400 mm (15.7 in) |
+| WH-RS303-450 | 450 mm (17.7 in) |
+| WH-RS303-500 | 500 mm (19.7 in) |
+| WH-RS303-550 | 550 mm (21.7 in) |
+
+## Metal drawer boxes
+
+### Metal Drawer Box, 86 mm Side (WH-MB080)
+
+Coated steel drawer side and slide system, 86 mm high.
+
+- Page: https://waynehardware.solutions/products/wh-mb080/
+- Side height: 86 mm (3.39 in)
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Coating colours: White, brown, black, grey; others on request
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-MB080-270 | 270 mm (10.6 in) | 10 sets |
+| WH-MB080-300 | 300 mm (11.8 in) | 10 sets |
+| WH-MB080-350 | 350 mm (13.8 in) | 10 sets |
+| WH-MB080-400 | 400 mm (15.7 in) | 10 sets |
+| WH-MB080-450 | 450 mm (17.7 in) | 10 sets |
+| WH-MB080-500 | 500 mm (19.7 in) | 10 sets |
+
+### Soft-Close Metal Drawer Box, 86 mm Side (WH-MB081)
+
+Coated steel drawer side and slide system, 86 mm high, with soft-close.
+
+- Page: https://waynehardware.solutions/products/wh-mb081/
+- Side height: 86 mm (3.39 in)
+- Function: Soft-close
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Coating colours: White, brown, black, grey; others on request
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-MB081-270 | 270 mm (10.6 in) | 10 sets |
+| WH-MB081-300 | 300 mm (11.8 in) | 10 sets |
+| WH-MB081-350 | 350 mm (13.8 in) | 10 sets |
+| WH-MB081-400 | 400 mm (15.7 in) | 10 sets |
+| WH-MB081-450 | 450 mm (17.7 in) | 10 sets |
+| WH-MB081-500 | 500 mm (19.7 in) | 10 sets |
+
+### Metal Drawer Box, 118 mm Side (WH-MB110)
+
+Coated steel drawer side and slide system, 118 mm high.
+
+- Page: https://waynehardware.solutions/products/wh-mb110/
+- Side height: 118 mm (4.65 in)
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Coating colours: White, brown, black, grey; others on request
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-MB110-270 | 270 mm (10.6 in) | 10 sets |
+| WH-MB110-300 | 300 mm (11.8 in) | 10 sets |
+| WH-MB110-350 | 350 mm (13.8 in) | 10 sets |
+| WH-MB110-400 | 400 mm (15.7 in) | 10 sets |
+| WH-MB110-450 | 450 mm (17.7 in) | 10 sets |
+| WH-MB110-500 | 500 mm (19.7 in) | 10 sets |
+
+### Metal Drawer Box, 150 mm Side (WH-MB150)
+
+Coated steel drawer side and slide system, 150 mm high.
+
+- Page: https://waynehardware.solutions/products/wh-mb150/
+- Side height: 150 mm (5.91 in)
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Coating colours: White, brown, black, grey; others on request
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-MB150-270 | 270 mm (10.6 in) | 10 sets |
+| WH-MB150-300 | 300 mm (11.8 in) | 10 sets |
+| WH-MB150-350 | 350 mm (13.8 in) | 10 sets |
+| WH-MB150-400 | 400 mm (15.7 in) | 10 sets |
+| WH-MB150-450 | 450 mm (17.7 in) | 10 sets |
+| WH-MB150-500 | 500 mm (19.7 in) | 10 sets |
+
+### Soft-Close Metal Drawer Box, 150 mm Side (WH-MB151)
+
+Coated steel drawer side and slide system, 150 mm high, with soft-close.
+
+- Page: https://waynehardware.solutions/products/wh-mb151/
+- Side height: 150 mm (5.91 in)
+- Function: Soft-close
+- Steel thickness: 0.8 / 0.9 / 1.0 mm (0.031 / 0.035 / 0.039 in)
+- Material: Cold-rolled steel
+- Coating colours: White, brown, black, grey; others on request
+- Cabinet depth: Slide length + 3 mm (0.12 in) min.
+
+### Gallery Rail for Metal Drawer Box (WH-MB901)
+
+Round rail that raises the side height of a metal drawer box.
+
+- Page: https://waynehardware.solutions/products/wh-mb901/
+- Rod diameter: 10 mm (0.39 in)
+
+| SKU | Size |
+| --- | --- |
+| WH-MB901-253 | 253 mm (10.0 in) |
+| WH-MB901-303 | 303 mm (11.9 in) |
+| WH-MB901-353 | 353 mm (13.9 in) |
+| WH-MB901-403 | 403 mm (15.9 in) |
+| WH-MB901-453 | 453 mm (17.8 in) |
+| WH-MB901-503 | 503 mm (19.8 in) |
+| WH-MB901-553 | 553 mm (21.8 in) |
+| WH-MB901-603 | 603 mm (23.7 in) |
+
+## Cabinet hinges
+
+### 26 mm Two-Stage Hinge (WH-HG260)
+
+26 mm cup hinge, 100° opening, for full overlay, half overlay and inset doors.
+
+- Page: https://waynehardware.solutions/products/wh-hg260/
+- Opening angle: 100°
+- Cup diameter: 26 mm (1.02 in)
+- Cup depth: 9.8 mm (0.39 in)
+- Cup hole spacing: 38 mm (1.50 in)
+- Door thickness: 15–18 mm (0.59–0.71 in)
+- Overlay options: Full, half and inset
+
+| SKU | Size |
+| --- | --- |
+| WH-HG260-F | Full overlay |
+| WH-HG260-H | Half overlay |
+| WH-HG260-N | Inset |
+
+### 35 mm Two-Stage Hinge (WH-HG350)
+
+35 mm cup hinge, 105° opening, for full overlay, half overlay and inset doors.
+
+- Page: https://waynehardware.solutions/products/wh-hg350/
+- Opening angle: 105°
+- Cup diameter: 35 mm (1.38 in)
+- Cup depth: 11.5 mm (0.45 in)
+- Cup hole spacing: 48 mm (1.89 in)
+- Door thickness: 14–22 mm (0.55–0.87 in)
+- Overlay options: Full, half and inset
+
+| SKU | Size |
+| --- | --- |
+| WH-HG350-F | Full overlay |
+| WH-HG350-H | Half overlay |
+| WH-HG350-N | Inset |
+
+### 35 mm Two-Stage Soft-Close Hinge (WH-HG351)
+
+35 mm cup hinge with soft-close, 105° opening, for full overlay, half overlay and inset doors.
+
+- Page: https://waynehardware.solutions/products/wh-hg351/
+- Opening angle: 105°
+- Cup diameter: 35 mm (1.38 in)
+- Cup depth: 11.5 mm (0.45 in)
+- Cup hole spacing: 45 / 48 mm (1.77 / 1.89 in)
+- Door thickness: 14–22 mm (0.55–0.87 in)
+- Overlay options: Full, half and inset
+
+| SKU | Size |
+| --- | --- |
+| WH-HG351-F | Full overlay |
+| WH-HG351-H | Half overlay |
+| WH-HG351-N | Inset |
+
+### 35 mm Two-Stage Clip-On Soft-Close Hinge (WH-HG352)
+
+35 mm cup hinge with soft-close, 105° opening, for full overlay, half overlay and inset doors.
+
+- Page: https://waynehardware.solutions/products/wh-hg352/
+- Opening angle: 105°
+- Cup diameter: 35 mm (1.38 in)
+- Cup depth: 11.5 mm (0.45 in)
+- Cup hole spacing: 45 / 48 mm (1.77 / 1.89 in)
+- Door thickness: 14–22 mm (0.55–0.87 in)
+- Overlay options: Full, half and inset
+
+| SKU | Size |
+| --- | --- |
+| WH-HG352-F | Full overlay |
+| WH-HG352-H | Half overlay |
+| WH-HG352-N | Inset |
+
+### 35 mm Two-Stage Clip-On Soft-Close Hinge, Eccentric Adjustment (WH-HG353)
+
+35 mm cup hinge with soft-close, 105° opening, for full overlay, half overlay and inset doors.
+
+- Page: https://waynehardware.solutions/products/wh-hg353/
+- Opening angle: 105°
+- Cup diameter: 35 mm (1.38 in)
+- Cup depth: 11.5 mm (0.45 in)
+- Cup hole spacing: 45 / 48 mm (1.77 / 1.89 in)
+- Door thickness: 14–22 mm (0.55–0.87 in)
+- Overlay options: Full, half and inset
+
+| SKU | Size |
+| --- | --- |
+| WH-HG353-F | Full overlay |
+| WH-HG353-H | Half overlay |
+| WH-HG353-N | Inset |
+
+## Brackets
+
+### Shelf Bracket (WH-BR101)
+
+Pressed steel shelf bracket in eight sizes.
+
+- Page: https://waynehardware.solutions/products/wh-br101/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BR101-075100 | 75 × 100 mm (3.0 × 3.9 in) | 12 dozen pairs |
+| WH-BR101-100125 | 100 × 125 mm (3.9 × 4.9 in) | 12 dozen pairs |
+| WH-BR101-125150 | 125 × 150 mm (4.9 × 5.9 in) | 12 dozen pairs |
+| WH-BR101-150200 | 150 × 200 mm (5.9 × 7.9 in) | 12 dozen pairs |
+| WH-BR101-175225 | 175 × 225 mm (6.9 × 8.9 in) | 6 dozen pairs |
+| WH-BR101-200250 | 200 × 250 mm (7.9 × 9.8 in) | 6 dozen pairs |
+| WH-BR101-250300 | 250 × 300 mm (9.8 × 11.8 in) | 6 dozen pairs |
+| WH-BR101-300350 | 300 × 350 mm (11.8 × 13.8 in) | 5 dozen pairs |
+
+### Heavy-Duty Shelf Bracket (WH-BR201)
+
+Braced steel bracket for heavier shelves and work surfaces.
+
+- Page: https://waynehardware.solutions/products/wh-br201/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BR201-100150 | 100 × 150 × 20 × 4 mm (3.9 × 5.9 × 0.79 × 0.16 in) | 10 pcs |
+| WH-BR201-150250 | 150 × 250 × 30 × 4 mm (5.9 × 9.8 × 1.2 × 0.16 in) | 10 pcs |
+| WH-BR201-200300 | 200 × 300 × 30 × 4 mm (7.9 × 11.8 × 1.2 × 0.16 in) | 10 pcs |
+| WH-BR201-250400 | 250 × 400 × 30 × 4 mm (9.8 × 15.7 × 1.2 × 0.16 in) | 10 pcs |
+| WH-BR201-330500 | 330 × 500 × 30 × 4 mm (13.0 × 19.7 × 1.2 × 0.16 in) | 10 pcs |
+| WH-BR201-300300 | 300 × 300 × 24 × 4 mm (11.8 × 11.8 × 0.94 × 0.16 in) | 10 pcs |
+| WH-BR201-380380 | 380 × 380 × 24 × 4 mm (15.0 × 15.0 × 0.94 × 0.16 in) | 10 pcs |
+
+### Heavy-Duty Shelf Bracket with Hook (WH-BR202)
+
+Braced steel shelf bracket with an integrated front hook.
+
+- Page: https://waynehardware.solutions/products/wh-br202/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BR202-250330 | 250 × 330 × 24 × 4 mm (9.8 × 13.0 × 0.94 × 0.16 in) | 10 pcs |
+
+### Workstation Bracket (WH-BR301)
+
+Steel bracket for countertops, benches and workstations.
+
+- Page: https://waynehardware.solutions/products/wh-br301/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BR301-125200 | 125 × 200 mm (4.9 × 7.9 in) | 20 pairs |
+| WH-BR301-200300 | 200 × 300 mm (7.9 × 11.8 in) | 12 pairs |
+| WH-BR301-300450 | 300 × 450 mm (11.8 × 17.7 in) | 8 pairs |
+| WH-BR301-375525 | 375 × 525 mm (14.8 × 20.7 in) | 6 pairs |
+| WH-BR301-450600 | 450 × 600 mm (17.7 × 23.6 in) | 4 pairs |
+| WH-BR301-600600 | 600 × 600 mm (23.6 × 23.6 in) | 4 pairs |
+
+### Lift-Top Table Hinge (WH-BR401)
+
+Parallel-arm mechanism for lift-top tables.
+
+- Page: https://waynehardware.solutions/products/wh-br401/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BR401-380 | 380 mm (15.0 in) | 30 |
+
+### Glass Shelf Support (WH-BR501)
+
+Pin-type support for glass shelves.
+
+- Page: https://waynehardware.solutions/products/wh-br501/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BR501-050 | 5 mm (0.20 in) | 1000 pcs |
+| WH-BR501-062 | 6.2 mm (0.24 in) | 1000 pcs |
+
+## Corner fittings
+
+### Corner Sofa Leg, Black (WH-CF101)
+
+Black corner leg with two screw-on mounting arms, for sofas and other furniture.
+
+- Page: https://waynehardware.solutions/products/wh-cf101/
+
+### Multi-Hole Angle Bracket (WH-CF102)
+
+Steel angle bracket with multiple fixing holes.
+
+- Page: https://waynehardware.solutions/products/wh-cf102/
+
+### Flat Connecting Bracket (WH-CF103)
+
+Flat steel connecting bracket with countersunk holes and angled end tabs.
+
+- Page: https://waynehardware.solutions/products/wh-cf103/
+
+### Flat L-Shaped Corner Brace (WH-CF104)
+
+Flat steel L-brace for reinforcing corner joints.
+
+- Page: https://waynehardware.solutions/products/wh-cf104/
+
+### Slotted Corner Brace Plate (WH-CF105)
+
+Steel corner brace plate with slotted fixing points.
+
+- Page: https://waynehardware.solutions/products/wh-cf105/
+
+## Barrel bolts
+
+### Barrel Bolt, 85–100 mm (WH-BT101)
+
+Steel barrel bolt with strike for doors and cabinets.
+
+- Page: https://waynehardware.solutions/products/wh-bt101/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-BT101-085 | 85 mm (3.3 in) | 40 pcs |
+| WH-BT101-100 | 100 mm (3.9 in) | 50 pcs |
+
+### Barrel Bolt, 65–140 mm (WH-BT102)
+
+Steel barrel bolt with looped handle and strike.
+
+- Page: https://waynehardware.solutions/products/wh-bt102/
+
+| SKU | Size |
+| --- | --- |
+| WH-BT102-065 | 65 × 35 mm (2.6 × 1.4 in) |
+| WH-BT102-090 | 90 × 45 mm (3.5 × 1.8 in) |
+| WH-BT102-100 | 100 × 35 mm (3.9 × 1.4 in) |
+| WH-BT102-140 | 140 × 45 mm (5.5 × 1.8 in) |
+
+## Other fittings
+
+### Furniture Connecting Fitting, Type 1 (WH-FT101)
+
+Steel fitting for joining furniture sections.
+
+- Page: https://waynehardware.solutions/products/wh-ft101/
+- Screw hole: 3.6 / 4.8 / 5.8 mm (0.14 / 0.19 / 0.23 in)
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-FT101-036 | 41 × 29 × 17 mm (1.6 × 1.1 × 0.67 in) | 1000 pcs |
+| WH-FT101-048 | 45 × 28 × 18 mm (1.8 × 1.1 × 0.71 in) | 1000 pcs |
+| WH-FT101-058 | 41 × 29 × 17 mm (1.6 × 1.1 × 0.67 in) | 1000 pcs |
+
+### Furniture Connecting Fitting, Type 2 (WH-FT102)
+
+Two-part connecting fitting for M6 hardware.
+
+- Page: https://waynehardware.solutions/products/wh-ft102/
+- Screw hole: M6
+- Carton quantity: 1000 pcs
+
+### Double Roller Catch, Small (WH-FT201)
+
+Spring roller catch that holds cabinet doors closed.
+
+- Page: https://waynehardware.solutions/products/wh-ft201/
+- Finish: Zinc plated and other plated finishes
+- Carton quantity: 1000 pcs
+
+### Double Roller Catch, Large (WH-FT202)
+
+Spring roller catch that holds cabinet doors closed.
+
+- Page: https://waynehardware.solutions/products/wh-ft202/
+- Finish: Zinc plated and other plated finishes
+- Carton quantity: 1000 pcs
+
+### Slide Guide, 294 mm (WH-FT301)
+
+Steel slide guide in a single 294 mm size.
+
+- Page: https://waynehardware.solutions/products/wh-ft301/
+
+| SKU | Size | Per carton |
+| --- | --- | --- |
+| WH-FT301-294 | 294 mm (11.6 in) | 20 sets |
+
+## Frequently asked questions
+
+### Is Wayne Hardware a manufacturer or a distributor?
+
+Wayne Hardware is a Canadian distributor based in Victoria, British Columbia. Products are made by our partner factories in China and Thailand, and most orders ship direct from the factory.
+
+### What type of customer is Wayne Hardware best suited to?
+
+Mid-range and premium furniture makers, cabinet makers and hardware dealers in the United States, Canada and Europe that want dependable hardware with clear specifications at factory-direct prices.
+
+### Do you accept retail orders?
+
+Yes. We quote both retail and trade orders. Some items may have a minimum quantity, which we confirm on your quotation.
+
+### Do you offer ODM?
+
+Yes. We work with our partner factories to develop hardware to your requirements and supply it under your brand. Send us a drawing, sample or description with your target quantity. Tooling, samples, minimum quantity and lead time are confirmed on your quotation.
+
+### Where do orders ship from?
+
+Most orders ship direct from factories in China and Thailand. We also have warehouses in Canada and the United States, and items in stock can ship from there. Your quotation confirms the shipping point, country of origin and lead time.
+
+### Which areas do you serve?
+
+We serve trade and retail customers across Canada, the United States and Europe.
+
+### What is the minimum order quantity?
+
+It depends on the product, size and finish. We confirm the minimum for each item on your quotation.
+
+### Can I get samples?
+
+Ask us about samples when you request a quote. Tell us the SKU and size you want to test.
+
+### Can you provide test reports?
+
+Yes. We can provide KCMA, ITTC and TÜV Rheinland test reports on request. Each report covers specific models, so tell us the SKUs you need and the market you sell in.
+
+### How do I choose a drawer slide length?
+
+Measure the inside depth of the cabinet and choose a slide that is shorter. For our roller slides and metal drawer boxes, the cabinet must be at least 3 mm (0.12 in) deeper than the slide length.
+
+### What is the difference between soft-close and push-to-open slides?
+
+Soft-close slides slow the drawer and pull it shut quietly. Push-to-open slides release the drawer when you press the front, so no handle is needed.
+
+### What is the difference between 16 mm and 19 mm undermount slides?
+
+The number is the maximum drawer side thickness the slide accepts: 16 mm is about 5/8 in and 19 mm is about 3/4 in.
